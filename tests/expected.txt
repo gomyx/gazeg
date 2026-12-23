@@ -1,0 +1,7 @@
+sample.py:2:8: Q001 use double quotes
+sample.py:5:11: Q001 use double quotes
+sample.py:6:7: Q001 use double quotes
+sample.py:7:9: Q002 triple-quoted string should use """
+sample.py:13:29: Q001 use double quotes
+sample.py:13:36: Q001 use double quotes
+1 file(s) checked, 6 finding(s), 0 fixed
